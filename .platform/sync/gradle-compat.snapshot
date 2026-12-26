@@ -1,0 +1,92 @@
+M	app
+D	app	module	model	IMPLEMENTATION	
+D	app	module	contracts	IMPLEMENTATION	
+D	app	module	presentation	IMPLEMENTATION	
+D	app	module	database	IMPLEMENTATION	
+D	app	module	cloud	IMPLEMENTATION	
+D	app	bom	androidx.compose:compose-bom:2026.05.01	IMPLEMENTATION	
+D	app	lib	com.microsoft.onnxruntime:onnxruntime-android:1.32.0	IMPLEMENTATION	
+D	app	lib	dev.rikka.shizuku:api:13.1.5	IMPLEMENTATION	
+D	app	lib	dev.rikka.shizuku:provider:13.1.5	IMPLEMENTATION	
+D	app	lib	org.lsposed.hiddenapibypass:hiddenapibypass:6.1	IMPLEMENTATION	
+D	app	lib	androidx.core:core-ktx:1.18.0	IMPLEMENTATION	
+D	app	lib	androidx.core:core-splashscreen:1.2.0	IMPLEMENTATION	
+D	app	lib	androidx.lifecycle:lifecycle-runtime-ktx:2.10.0	IMPLEMENTATION	
+D	app	lib	androidx.activity:activity-compose:1.13.0	IMPLEMENTATION	
+D	app	lib	androidx.compose.ui:ui	IMPLEMENTATION	
+D	app	lib	androidx.compose.ui:ui-graphics	IMPLEMENTATION	
+D	app	lib	androidx.compose.ui:ui-tooling-preview	IMPLEMENTATION	
+D	app	lib	androidx.compose.material3:material3	IMPLEMENTATION	
+D	app	lib	androidx.compose.foundation:foundation	IMPLEMENTATION	
+D	app	lib	androidx.compose.material:material-icons-extended:1.7.8	IMPLEMENTATION	
+D	app	lib	androidx.navigation:navigation-compose:2.9.8	IMPLEMENTATION	
+D	app	lib	androidx.lifecycle:lifecycle-viewmodel-compose:2.10.0	IMPLEMENTATION	
+D	app	lib	org.jetbrains.kotlinx:kotlinx-serialization-json:1.11.0	IMPLEMENTATION	
+D	app	lib	androidx.room:room-runtime:2.8.4	IMPLEMENTATION	
+D	app	lib	androidx.room:room-ktx:2.8.4	IMPLEMENTATION	
+D	app	lib	androidx.datastore:datastore-preferences:1.3.0	IMPLEMENTATION	
+D	app	lib	com.mikepenz:multiplatform-markdown-renderer-m3:0.41.0	IMPLEMENTATION	
+D	app	lib	org.jetbrains:markdown:0.7.5	IMPLEMENTATION	
+D	app	lib	io.coil-kt:coil-compose:2.7.0	IMPLEMENTATION	
+D	app	lib	ru.noties:jlatexmath-android:0.2.0	IMPLEMENTATION	
+D	app	lib	androidx.media3:media3-exoplayer:1.10.1	IMPLEMENTATION	
+D	app	lib	androidx.media3:media3-ui:1.10.1	IMPLEMENTATION	
+D	app	lib	androidx.camera:camera-camera2:1.6.1	IMPLEMENTATION	
+D	app	lib	androidx.camera:camera-lifecycle:1.6.1	IMPLEMENTATION	
+D	app	lib	androidx.camera:camera-view:1.6.1	IMPLEMENTATION	
+D	app	lib	com.google.zxing:core:3.5.3	IMPLEMENTATION	
+D	app	lib	com.squareup.okhttp3:okhttp:5.3.2	IMPLEMENTATION	
+D	app	lib	com.materialkolor:material-color-utilities:4.1.1	IMPLEMENTATION	
+D	app	lib	com.airbnb.android:lottie-compose:6.6.2	IMPLEMENTATION	
+D	app	lib	androidx.work:work-runtime-ktx:2.10.0	IMPLEMENTATION	
+D	app	lib	com.github.mwiede:jsch:0.2.23	IMPLEMENTATION	
+D	app	lib	org.apache.commons:commons-compress:1.27.1	IMPLEMENTATION	
+D	app	lib	io.ktor:ktor-server-core:3.4.2	IMPLEMENTATION	
+D	app	lib	io.ktor:ktor-server-cio:3.4.2	IMPLEMENTATION	
+D	app	lib	io.ktor:ktor-server-websockets:3.4.2	IMPLEMENTATION	
+D	app	lib	org.bouncycastle:bcpkix-jdk18on:1.86	IMPLEMENTATION	
+D	app	lib	io.ktor:ktor-server-test-host:3.4.2	TEST_IMPLEMENTATION	
+D	app	lib	androidx.compose.ui:ui-tooling	IMPLEMENTATION	debug
+D	app	lib	junit:junit:4.13.2	TEST_IMPLEMENTATION	
+D	app	lib	io.mockk:mockk:1.13.12	TEST_IMPLEMENTATION	
+D	app	lib	org.jetbrains.kotlinx:kotlinx-coroutines-test:1.9.0	TEST_IMPLEMENTATION	
+D	app	lib	androidx.arch.core:core-testing:2.2.0	TEST_IMPLEMENTATION	
+D	app	lib	org.robolectric:robolectric:4.16	TEST_IMPLEMENTATION	
+D	app	lib	androidx.compose.ui:ui-test-junit4	TEST_IMPLEMENTATION	
+D	app	lib	androidx.compose.ui:ui-test-manifest	IMPLEMENTATION	debug
+M	model
+D	model	bom	androidx.compose:compose-bom:2026.05.01	API	
+D	model	lib	androidx.compose.runtime:runtime	API	
+D	model	lib	org.jetbrains.kotlinx:kotlinx-serialization-json:1.11.0	API	
+D	model	lib	com.mikepenz:multiplatform-markdown-renderer-m3:0.41.0	API	
+D	model	lib	junit:junit:4.13.2	TEST_IMPLEMENTATION	
+M	contracts
+D	contracts	module	model	API	
+D	contracts	lib	org.jetbrains.kotlinx:kotlinx-serialization-json:1.11.0	API	
+D	contracts	lib	org.jetbrains.kotlinx:kotlinx-coroutines-core:1.10.2	API	
+D	contracts	lib	junit:junit:4.13.2	TEST_IMPLEMENTATION	
+M	presentation
+D	presentation	module	model	API	
+D	presentation	module	contracts	IMPLEMENTATION	
+D	presentation	lib	org.jetbrains:markdown:0.7.5	IMPLEMENTATION	
+D	presentation	lib	junit:junit:4.13.2	TEST_IMPLEMENTATION	
+M	database
+D	database	module	model	API	
+D	database	lib	androidx.room:room-runtime:2.8.4	API	
+D	database	lib	androidx.room:room-ktx:2.8.4	API	
+D	database	lib	org.jetbrains.kotlinx:kotlinx-serialization-json:1.11.0	IMPLEMENTATION	
+D	database	lib	androidx.room:room-compiler:2.8.4	COMPILE_ONLY	
+D	database	lib	junit:junit:4.13.2	TEST_IMPLEMENTATION	
+D	database	lib	io.mockk:mockk:1.13.12	TEST_IMPLEMENTATION	
+D	database	lib	org.jetbrains.kotlinx:kotlinx-coroutines-test:1.9.0	TEST_IMPLEMENTATION	
+D	database	lib	androidx.arch.core:core-testing:2.2.0	TEST_IMPLEMENTATION	
+D	database	lib	androidx.test:core:1.5.0	TEST_IMPLEMENTATION	
+D	database	lib	org.robolectric:robolectric:4.16	TEST_IMPLEMENTATION	
+M	cloud
+D	cloud	module	contracts	API	
+D	cloud	lib	com.squareup.okhttp3:okhttp:5.3.2	API	
+D	cloud	lib	junit:junit:4.13.2	TEST_IMPLEMENTATION	
+D	cloud	lib	io.mockk:mockk:1.13.12	TEST_IMPLEMENTATION	
+D	cloud	lib	org.jetbrains.kotlinx:kotlinx-coroutines-test:1.9.0	TEST_IMPLEMENTATION	
+D	cloud	lib	androidx.test:core:1.5.0	TEST_IMPLEMENTATION	
+D	cloud	lib	org.robolectric:robolectric:4.16	TEST_IMPLEMENTATION	

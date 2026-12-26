@@ -1,0 +1,45 @@
+{
+  "version": 1,
+  "projects": [
+    {
+      "id": "Agora",
+      "name": "Agora",
+      "root": "",
+      "buildSystem": "gradle-compat",
+      "settings": {},
+      "modules": [
+        {
+          "id": "app",
+          "name": "app",
+          "dir": "app"
+        },
+        {
+          "id": "cloud",
+          "name": "cloud",
+          "dir": "provider/cloud"
+        },
+        {
+          "id": "contracts",
+          "name": "contracts",
+          "dir": "core/contracts"
+        },
+        {
+          "id": "database",
+          "name": "database",
+          "dir": "data/database"
+        },
+        {
+          "id": "model",
+          "name": "model",
+          "dir": "core/model"
+        },
+        {
+          "id": "presentation",
+          "name": "presentation",
+          "dir": "core/presentation"
+        }
+      ],
+      "libraries": []
+    }
+  ]
+}
